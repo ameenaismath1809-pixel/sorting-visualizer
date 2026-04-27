@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sorting Playground</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="app">
+
+<div class="container">
+
+<h2>🎮 Sorting Playground</h2>
+
+<div class="controls">
+
+<label for="size">Size</label>
+<input id="size" type="number" min="2" placeholder="Enter size">
+
+<label for="algo">Algorithm</label>
+<select id="algo" onchange="updateInfo()">
+  <option value="bubble">Bubble</option>
+  <option value="selection">Selection</option>
+  <option value="quick">Quick</option>
+  <option value="merge">Merge</option>
+</select>
+
+<label for="speed">Speed</label>
+<input id="speed" type="range" min="1" max="100" value="50">
+
+</div>
+
+<div class="buttons">
+  <button onclick="generate()">Generate</button>
+  <button onclick="play()">Play</button>
+  <button onclick="startGame()">Game</button>
+</div>
+
+<div id="info"></div>
+<div id="instructions"></div>
+
+<div id="visualizer"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+window.onload = generate;
+</script>
+
+</body>
+</html>

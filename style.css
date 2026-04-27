@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  text-align: center;
+}
+
+/* ENTER PAGE */
+.enter {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, pink, lightblue);
+}
+
+.center-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+/* IMPORTANT: anchor styled as button */
+.enter-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: hotpink;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+/* APP */
+.app {
+  background: #f0f4ff;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+input, select {
+  padding: 8px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  background: hotpink;
+  color: white;
+  border-radius: 10px;
+}
+
+#visualizer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 350px;
+  margin-top: 20px;
+}
+
+.bar {
+  width: 20px;
+  margin: 3px;
+  background: hotpink;
+  position: relative;
+}
+
+.bar span {
+  position: absolute;
+  bottom: -15px;
+  font-size: 12px;
+}
+
+.ball {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+  border-radius: 50%;
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
